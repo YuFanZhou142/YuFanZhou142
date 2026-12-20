@@ -19,7 +19,7 @@
 
 ## About Me
 
-Vann is currently a 2023 undergraduate student majoring in Communication Engineering at the Xiamen University. My current research interests include VLM/LLM reasoning, Agent System, and Efficient-AI. As an early-stage researcher, I remain in the learning stage, working diligently to solidify domain knowledge and explore cutting-edge research frontiers.
+Vann is currently a 2023 undergraduate student majoring in Communication Engineering at the Xiamen University. And I am planning to pursue my PhD degree at the HKUST. My current research interests include VLM/LLM reasoning, Agent System, and Efficient-AI. As an early-stage researcher, I remain in the learning stage, working diligently to solidify domain knowledge and explore cutting-edge research frontiers.
 
 I am actively seeking research collaborations and industry intern positions — <font color="red">**please feel free to reach out!**</font>
 
@@ -41,4 +41,4 @@ I am actively seeking research collaborations and industry intern positions — 
 
 ---
 
-*Last updated: 2026-11-13*
+*Last updated: 2026-12-20*
